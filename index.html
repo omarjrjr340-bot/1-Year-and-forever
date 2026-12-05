@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سنةسوا❤️</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #071726;
+    color: #eaf7ff;
+    font-family: Tahoma, Arial, sans-serif;
+}
+
+.bg {
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    background: url('IMG_7594.JPG') center/cover no-repeat;
+}
+
+.bg:after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(#07172688, #06182bdc);
+}
+
+#snow {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 4;
+}
+
+.wrap {
+    width: min(1080px, 92%);
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    padding: 75px 12px 45px;
+}
+
+.small {
+    letter-spacing: 3px;
+    color: #d9f1ff;
+    font-size: .8rem;
+}
+
+h1 {
+    font-size: clamp(2.5rem, 7vw, 5rem);
+    margin: 15px 0;
+    text-shadow: 0 4px 22px #001;
+}
+
+header p {
+    font-size: clamp(1rem, 2.5vw, 1.3rem);
+    line-height: 1.8;
+}
+
+.pill {
+    display: inline-block;
+    border: 1px solid #ffffff55;
+    border-radius: 30px;
+    padding: 12px 22px;
+    background: #dff5ff18;
+    backdrop-filter: blur(8px);
+}
+
+.panel {
+    margin: 25px auto 55px;
+    padding: clamp(20px, 4vw, 40px);
+    border: 1px solid #ffffff44;
+    border-radius: 26px;
+    background: #071a2bbd;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 15px 45px #0003;
+}
+
+h2 {
+    text-align: center;
+    font-size: clamp(1.6rem, 4vw, 2.4rem);
+    margin: 0 0 12px;
+}
+
+.hint {
+    text-align: center;
+    color: #d4eaff;
+    margin: 0 0 25px;
+}
+
+.letter {
+    white-space: pre-wrap;
+    text-align: center;
+    line-height: 2;
+    font-size: 1.08rem;
+    padding: 22px;
+    border: 1px dashed #ffffff55;
+    border-radius: 18px;
+    background: #ffffff08;
+    min-height: 170px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 14px;
+}
+
+.memory {
+    position: relative;
+    aspect-ratio: 3/4;
+    overflow: hidden;
+    border-radius: 16px;
+    border: 1px solid #ffffff44;
+    background: linear-gradient(145deg, #cdeeff33, #071a2b99);
+}
+
+.memory img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.placeholder {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-content: center;
+    text-align: center;
+    gap: 8px;
+    color: #e5f6ff;
+}
+
+.placeholder b {
+    font-size: 2rem;
+    font-weight: normal;
+}
+
+footer {
+    text-align: center;
+    padding: 0 12px 40px;
+    color: #d9efff;
+}
+
+@media(max-width:800px) {
+    .gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media(max-width:480px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .panel {
+        border-radius: 20px;
+    }
+}
+
+/* LOGIN PAGE */
+
+.login-screen {
+    position: fixed;
+    inset: 0;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 22px;
+    background:
+        linear-gradient(180deg, #071726aa, #061426ee),
+        url('IMG_7594.JPG') center/cover no-repeat;
+}
+
+.login-card {
+    width: min(440px, 100%);
+    text-align: center;
+    padding: clamp(24px, 5vw, 42px);
+    border: 1px solid #ffffff55;
+    border-radius: 28px;
+    background: #071a2bd9;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 20px 70px #0007;
+}
+
+.login-card h1 {
+    font-size: clamp(1.8rem, 6vw, 3rem);
+    margin: 0 0 8px;
+}
+
+.login-date {
+    font-size: .88rem;
+    color: #d5eaff;
+    margin: 0 0 24px;
+}
+
+.login-label {
+    display: block;
+    margin: 0 0 10px;
+    font-size: 1.1rem;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 14px;
+    border: 1px solid #ffffff55;
+    background: #ffffff12;
+    color: #fff;
+    text-align: center;
+    font-size: 1.1rem;
+    outline: none;
+}
+
+.login-card input:focus {
+    border-color: #c7eaff;
+    box-shadow: 0 0 0 3px #b9e5ff22;
+}
+
+.login-card button {
+    margin-top: 14px;
+    width: 100%;
+    padding: 13px;
+    border: 0;
+    border-radius: 14px;
+    background: #d8f1ff;
+    color: #10273d;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.login-error {
+    min-height: 24px;
+    color: #ffd6e0;
+    font-size: .9rem;
+    margin: 10px 0 0;
+}
+
+.login-screen.hidden {
+    display: none;
+}
+/* CHRISTMAS DECORATIONS */
+
+.christmas-lights {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 65px;
+    z-index: 6;
+    display: flex;
+    justify-content: space-around;
+    padding-top: 12px;
+    pointer-events: none;
+}
+
+.christmas-lights::before {
+    content: "";
+    position: absolute;
+    top: 13px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: #202b35;
+}
+
+.christmas-lights span {
+    width: 11px;
+    height: 16px;
+    border-radius: 50%;
+    background: #ffe7a0;
+    box-shadow: 0 0 15px 5px #ffe7a088;
+    animation: lights 1.5s infinite alternate;
+}
+
+.christmas-lights span:nth-child(2n) {
+    background: #bdeaff;
+    box-shadow: 0 0 15px 5px #bdeaff88;
+    animation-delay: .5s;
+}
+
+.christmas-lights span:nth-child(3n) {
+    background: #ffb8c9;
+    box-shadow: 0 0 15px 5px #ffb8c988;
+    animation-delay: .8s;
+}
+
+@keyframes lights {
+    from { opacity: .4; transform: scale(.8); }
+    to { opacity: 1; transform: scale(1.15); }
+}
+
+.santa {
+    position: fixed;
+    top: 75px;
+    right: 18px;
+    z-index: 3;
+    font-size: 55px;
+    animation: santaMove 3s infinite ease-in-out;
+    pointer-events: none;
+}
+
+.christmas-tree {
+    position: fixed;
+    bottom: 15px;
+    left: 15px;
+    z-index: 3;
+    font-size: 65px;
+    filter: drop-shadow(0 0 12px #b4ffd088);
+    pointer-events: none;
+}
+
+@keyframes santaMove {
+    0%, 100% { transform: translateY(0) rotate(-4deg); }
+    50% { transform: translateY(9px) rotate(4deg); }
+}
+
+@media(max-width:480px) {
+    .santa { font-size: 40px; right: 7px; top: 58px; }
+    .christmas-tree { font-size: 45px; left: 5px; bottom: 8px; }
+    .christmas-lights span { width: 8px; height: 12px; }
+}
+/* VIDEO MEMORIES */
+
+.video-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.video-card {
+    padding: 12px;
+    border-radius: 20px;
+    background: #dff5ff12;
+    border: 1px solid #ffffff44;
+    box-shadow: 0 10px 30px #0004;
+    transition: .3s;
+}
+
+.video-card:hover {
+    transform: translateY(-6px);
+    background: #dff5ff22;
+}
+
+.video-card video {
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    object-fit: cover;
+    display: block;
+    border-radius: 14px;
+    background: #000;
+}
+
+.video-card h3 {
+    text-align: center;
+    color: #eaf7ff;
+    margin: 14px 0 5px;
+}
+
+.video-card p {
+    text-align: center;
+    color: #c9e5f8;
+    font-size: .85rem;
+    margin: 5px 0;
+}
+
+@media(max-width:700px) {
+    .video-gallery {
+        grid-template-columns: 1fr;
+        width: min(340px, 100%);
+        margin: auto;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- LOGIN SCREEN -->
+
+<div class="login-screen" id="loginScreen">
+
+    <div class="login-card">
+
+        <h1>كل سنة وإحنا سوا ❤</h1>
+
+        <p class="login-date">
+            ؟اي التاريخ اللي اتعرفنا فيه
+        </p>
+
+        <label class="login-label" for="passwordInput">
+            تسجيل الدخول
+        </label>
+
+        <input
+            id="passwordInput"
+            type="password"
+            placeholder="اكتبي الباسورد"
+            autocomplete="off"
+            inputmode="text"
+        >
+
+        <button id="loginButton" type="button">
+            دخول ♡
+        </button>
+
+        <p class="login-error" id="loginError" aria-live="polite"></p>
+
+    </div>
+
+</div>
+
+<div class="bg"></div>
+<!-- CHRISTMAS DECORATIONS -->
+
+<div class="christmas-lights">
+    <span></span><span></span><span></span>
+    <span></span><span></span><span></span>
+    <span></span><span></span><span></span>
+    <span></span><span></span><span></span>
+</div>
+
+<div class="santa">🎅🏻</div>
+
+<div class="christmas-tree">🎄</div>
+
+<canvas id="snow"></canvas>
+<audio id="bgMusic" loop preload="auto">
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- WEBSITE INTRO -->
+
+<header class="wrap">
+
+    <div class="small">
+        A DAY TO REMEMBER
+    </div>
+
+    <h1>
+        12 • 12
+    </h1>
+
+    <p class="subtitle">
+        Our First Meeting ♡
+    </p>
+
+    <div class="pill">
+        Some dates are more than just numbers
+    </div>
+
+    <p class="subtitle" style="margin-top:22px">
+        12/12
+        <br>
+        <strong>The Beginning of Our Story</strong>
+    </p>
+
+    <div class="pill">
+        ∞ ♡ ∞
+    </div>
+
+</header>
+
+<main class="wrap">
+
+    <!-- LETTER -->
+
+    <section class="panel">
+
+        <h2>
+            طبعا كل الناس بتبعت لبعض رساله ف يوم زي
+            ده بس انا طبعا مشاكس 
+            ف حبيت اعملها بطريقه مختلفه 😛😂♥♥💌
+        </h2>
+
+        <p class="hint">
+        لاغلي شخص عندي ف حياتي نور عيني و بنوتي الصغيره روكا
+        </p>
+
+        <div class="letter">My Lovely Girl،
+
+سنة كاملة وإنتي جزء جميل من حياتي كل ذكرى بينا مهما كانت بسيطة، ليها مكان خاص عندي.
+
+مبسوط بكل لحظة ضحكنا فيها وبكل تفصيلة خلت السنة دي مختلفة
+
+أتمنى السنة الجديدة لينا تكون مليانة فرحة وراحة وذكريات أحلى،
+ونفضل دايمًا نختار بعض ونكبر بالحاجات الحلوة اللي بينا.
+بحبك و بموت فيكي و احلي سنه عدت عليا ف حياتي 
+شكرا لوجودك جمبي ي روح الروج 
+يحته من كل حته 😂❤
+اتمني نفضل مع بعض العمر كلو 
+I Said If It Ain't U Then I Don't Want Nobody Else
+بموووووت فيييكييييييييييي
+بحبك اوييييييييييييييي
+
+Happy one year to us 🤍
+— عمر</div>
+
+    </section>
+
+    <!-- MEMORIES -->
+
+    <section class="panel">
+
+        <h2>حبه حب كده بينا  📸
+        </h2>
+        
+
+        <p class="hint">
+            
+            
+        </p>
+
+        <div class="gallery">
+
+            <div class="memory">
+                <img src="m1.png" alt="m1.png" onerror="this.style.display='none'">
+                <div class="placeholder"><b>❄</b><span>Memory 01</span></div>
+            </div>
+
+            <div class="memory">
+                <img src="IMG_8157.JPG" alt="IMG_8157.JPG" onerror="this.style.display='none'">
+                <div class="placeholder"><b>❄</b><span>Memory 02</span></div>
+            </div>
+
+            <div class="memory">
+                <img src="IMG_0273.JPG" alt="IMG_0273.JPG" onerror="this.style.display='none'">
+                <div class="placeholder"><b>❄</b><span>Memory 03</span></div>
+            </div>
+
+            <div class="memory">
+                <img src="IMG_8171.JPG" alt="IMG_8171.JPG" onerror="this.style.display='none'">
+                <div class="placeholder"><b>❄</b><span>Memory 04</span></div>
+            </div>
+
+            <div class="memory">
+                <img src="IMG_6701.JPG" alt="IMG_6701.JPG" onerror="this.style.display='none'">
+                <div class="placeholder"><b>❄</b><span>Memory 05</span></div>
+            </div>
+
+            <div class="memory">
+                <img src="IMG_8171.JPG" alt="IMG_8171.JPG" onerror="this.style.display='none'">
+                <div class="placeholder"><b>❄</b><span>Memory 06</span></div>
+            </div>
+
+            <div class="memory">
+                <img src="IMG_8154.JPG" alt="IMG_8154.JPG" onerror="this.style.display='none'">
+                <div class="placeholder"><b>❄</b><span>Memory 07</span></div>
+            </div>
+
+            <div class="memory">
+                <img src="IMG_8163.JPG" alt="IMG_8163.JPG" onerror="this.style.display='none'">
+                <div class="placeholder"><b>❄</b><span>Memory 08</span></div>
+            </div>
+
+            <div class="memory">
+                <img src="IMG_6688.JPG" alt="IMG_6688.JPG" onerror="this.style.display='none'">
+                <div class="placeholder"><b>❄</b><span>Memory 09</span></div>
+            </div>
+
+            <div class="memory">
+                <img src="IMG_7604.JPG" alt="IMG_7604.JPG" onerror="this.style.display='none'">
+                <div class="placeholder"><b>❄</b><span>Memory 10</span></div>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- OUR VIDEO MEMORIES -->
+
+<section class="panel">
+
+    <h2>احلي زكريات سوا 🎬</h2>
+
+    <p class="hint">
+        شويه من احلي اوقات حياتي لما ببقي معاكي ♡
+    </p>
+
+    <div class="video-gallery">
+
+        <div class="video-card">
+            <video controls playsinline preload="metadata">
+                <source src="video1.mp4" type="video/mp4">
+            </video>
+            <h3>لقطه عفويه التقطتها خطيبتي اثناء الاسترخاء ♡</h3>
+            <p>سووو كيوووت ي بطتيي</p>
+        </div>
+
+        <div class="video-card">
+            <video controls playsinline preload="metadata">
+                <source src="video2.mp4" type="video/mp4">
+            </video>
+            <h3>شرح اهم النظريات والمتلازمات الطبيه شاهد قبل الحذف 🤍</h3>
+            <p>ضحكتهااااا يجدعاااان😍</p>
+        </div>
+
+        <div class="video-card">
+            <video controls playsinline preload="metadata">
+                <source src="video3.mp4" type="video/mp4">
+            </video>
+            <h3>هنا راييحين نااااكل عيش وملح مع بعض لاول مره ♾️</h3>
+            <p>الله يخربيوتكو نسيناااا التوميهههه</p>
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer class="wrap">
+    اتمني تكون هديه حلوه و عجبتك ي قطتي ❤ by omar.
+</footer>
+
+<script>
+
+// LOGIN PASSWORD
+
+const loginScreen = document.getElementById('loginScreen');
+const passwordInput = document.getElementById('passwordInput');
+const loginButton = document.getElementById('loginButton');
+const loginError = document.getElementById('loginError');
+
+function tryLogin() {
+
+    if (passwordInput.value === '12/12') {
+
+        loginScreen.classList.add('hidden');
+        document.body.style.overflow = '';
+
+        const music = document.getElementById('bgMusic');
+        music.volume = 0.5;
+
+        music.play().catch(error => {
+            console.log('تعذر تشغيل الأغنية تلقائيًا');
+        });
+
+    } else {
+
+        loginError.textContent = '    غلط ي نونتي .... **/** جربي تاني بالصيغه دي ♡';
+
+        passwordInput.value = '';
+        passwordInput.focus();
+
+    }
+
+}
+
+loginButton.addEventListener('click', tryLogin);
+
+passwordInput.addEventListener('keydown', event => {
+    if (event.key === 'Enter') {
+        tryLogin();
+    }
+});
+
+document.body.style.overflow = 'hidden';
+
+
+// SNOW ANIMATION
+
+(() => {
+
+    const c = document.getElementById('snow');
+    const x = c.getContext('2d');
+
+    let f = [];
+
+    function size() {
+
+        c.width = innerWidth;
+        c.height = innerHeight;
+
+        f = Array.from(
+            {
+                length: Math.min(140, Math.floor(innerWidth / 7))
+            },
+            () => ({
+                x: Math.random() * c.width,
+                y: Math.random() * c.height,
+                r: Math.random() * 2.5 + .6,
+                s: Math.random() * 1.1 + .35,
+                d: (Math.random() - .5) * .7,
+                a: Math.random() * .65 + .25
+            })
+        );
+
+    }
+
+    function draw() {
+
+        x.clearRect(0, 0, c.width, c.height);
+
+        f.forEach(q => {
+
+            x.beginPath();
+
+            x.fillStyle = `rgba(235,248,255,${q.a})`;
+
+            x.arc(q.x, q.y, q.r, 0, Math.PI * 2);
+
+            x.fill();
+
+            q.y += q.s;
+            q.x += q.d;
+
+            if (q.y > c.height + 5) {
+                q.y = -5;
+                q.x = Math.random() * c.width;
+            }
+
+            if (q.x < 0) q.x = c.width;
+
+            if (q.x > c.width) q.x = 0;
+
+        });
+
+        requestAnimationFrame(draw);
+
+    }
+
+    addEventListener('resize', size);
+
+    size();
+    draw();
+
+})();
+
+</script>
+
+</body>
+</html>
